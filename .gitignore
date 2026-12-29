@@ -1,0 +1,23 @@
+# Compiled build outputs
+AWN_Version/build/
+AWN_Version/out/
+
+# Heavy assets & binaries (exceeds GitHub 100 MB limit / too large for Git)
+AWN_Version/data/
+AWN_Version/htdocs/images/
+Mod_Local/
+*.rar
+
+# Old zip backups
+AWN_Version/backupsrc/
+
+# Environment / secret files
+.env
+*.env
+
+# IDE & OS temporary files
+.idea/
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
